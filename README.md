@@ -1,13 +1,12 @@
 <div align="center">
-  <img src="https://github.com/darHH/darhh/blob/335df7a483766c1eb1fbb3ddc56d9ef90d1417d0/LinkedinCoverImage.png" alt="Banner"/>
+  <img width="1584" height="396" alt="linkedin_banner_canva" src="https://github.com/user-attachments/assets/7f6f6d19-282f-4a38-befc-ed89fa5042cf" />
 </div>
 
 ### Darren Teo Hee Hong
 #### B.Comp. (Hons) in Computer Science at NUS Specializing in Software Engineering and Database Systems
 
-Full-stack software engineer with 1+ years of experience building production web apps and APIs serving nation-wide public users and global customers, passionate about optimizing technology for business needs and navigating engineering trade-offs.
+Full-stack software engineer with 1+ years of experience shipping and maintaining production TypeScript, React, Go, and PostgreSQL systems used nation-wide and globally.
 
-- 🚀 I found and led [The Meeples](https://x.com/meeplesmetro), a Web3 NFT project where I managed a cross-functional team and built a community of over 1,000 members.
 - 👨‍💻 I previously worked as a Software Developer at **GovTech's GovWallet team** and **Fisher8 Capital**, where I built, tested, shipped, and maintained end-to-end projects.
 - 🌱 In my free time, I enjoy caring for and selling my houseplants at [Darplants](https://www.darplants.com/).
 - 😁 You can learn more about me at [darhh.com](https://www.darhh.com/) and connect with me on [LinkedIn](https://www.linkedin.com/in/darhh).
