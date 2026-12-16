@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="1584" height="396" alt="linkedin_banner_canva" src="https://github.com/user-attachments/assets/7f6f6d19-282f-4a38-befc-ed89fa5042cf" />
+  <img width="1584" height="396" alt="linkedin banner w words" src="https://github.com/user-attachments/assets/aa6ecb71-3d15-44a3-a61f-d114f15e5ef9" />
 </div>
 
 ### Darren Teo Hee Hong
@@ -7,9 +7,15 @@
 
 Full-stack software engineer with 1+ years of experience shipping and maintaining production TypeScript, React, Go, and PostgreSQL systems used nation-wide and globally.
 
-- 👨‍💻 I previously worked as a Software Developer at **GovTech's GovWallet team** and **Fisher8 Capital**, where I built, tested, shipped, and maintained end-to-end projects.
+- 👨‍💻 My work experiences include:
+  - Klook, Backend Engineer Intern (Current)
+  - Govtech, Software Engineer Intern
+  - NUS, Software Engineer Tutor
+  - Fisher8 Capital, Software Developer Intern
+    
 - 🌱 In my free time, I enjoy caring for and selling my houseplants at [Darplants](https://www.darplants.com/).
-- 😁 You can learn more about me at [darhh.com](https://www.darhh.com/) and connect with me on [LinkedIn](https://www.linkedin.com/in/darhh).
+  
+- 😁 You can learn more about me at [darhh.com](https://www.darhh.com/) and am always to connect on [LinkedIn](https://www.linkedin.com/in/darhh).
 
 ### A collection of the tools and technologies I’ve worked with
 
